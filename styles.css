@@ -514,6 +514,22 @@ h1 {
   gap: 1rem;
 }
 
+.news-papers {
+  margin: 0.5rem 0 0;
+  padding-left: 1.15rem;
+  font-size: 0.93rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.news-papers li + li {
+  margin-top: 0.35rem;
+}
+
+.news-papers li::marker {
+  color: var(--accent);
+}
+
 .news-list time {
   margin-bottom: 0;
 }
