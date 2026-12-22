@@ -374,6 +374,10 @@ h1 {
   color: var(--accent-dark);
 }
 
+.venue.conference {
+  font-weight: 400;
+}
+
 .venue {
   color: var(--ink);
   font-weight: 560;
