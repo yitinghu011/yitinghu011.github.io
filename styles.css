@@ -11,7 +11,6 @@
   --accent-dark: #92763b;
   --lavender: #d9d4ec;
   --shadow: 0 26px 70px rgba(32, 36, 43, 0.22);
-  --card-shadow: 0 10px 30px rgba(32, 36, 43, 0.06);
 }
 
 :root[data-theme="dark"] {
@@ -27,7 +26,6 @@
   --accent-dark: #e8d491;
   --lavender: #53506b;
   --shadow: 0 26px 70px rgba(0, 0, 0, 0.42);
-  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
 }
 
 * {
@@ -379,7 +377,7 @@ h1 {
   border: 0;
   border-radius: 8px;
   background: color-mix(in srgb, var(--soft) 72%, var(--frame));
-  box-shadow: var(--card-shadow);
+  box-shadow: none;
 }
 
 .publication-card {
