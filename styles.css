@@ -293,19 +293,6 @@ h1 {
   margin: 0.34rem 0;
 }
 
-.soft-button {
-  min-height: 40px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 1.8rem;
-  border-radius: 8px;
-  background: color-mix(in srgb, var(--accent) 14%, var(--frame));
-  color: #9d4960;
-  font-weight: 720;
-  padding: 0.45rem 1rem;
-}
-
 .content {
   min-width: 0;
   padding: 1.05rem 0 0.8rem;
@@ -603,10 +590,6 @@ h1 {
     min-width: 0;
     padding: 0 0.25rem;
     text-align: center;
-  }
-
-  .nav-links a:nth-of-type(3) {
-    grid-column: 1 / -1;
   }
 
   .icon-button {
