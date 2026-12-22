@@ -359,6 +359,9 @@ h1 {
 }
 
 .publication-card h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
   margin: 0 0 0.35rem;
   color: var(--ink);
   font-size: 1.08rem;
@@ -371,7 +374,8 @@ h1 {
 }
 
 .authors span {
-  color: var(--accent-dark);
+  color: inherit;
+  font-weight: 700;
 }
 
 .venue.conference {
