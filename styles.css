@@ -376,7 +376,7 @@ h1 {
 .publication-card,
 .project-card,
 .timeline article {
-  border: 1px solid var(--line);
+  border: 0;
   border-radius: 8px;
   background: color-mix(in srgb, var(--soft) 72%, var(--frame));
   box-shadow: var(--card-shadow);
