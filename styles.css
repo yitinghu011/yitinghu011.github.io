@@ -175,7 +175,7 @@ h2 {
 
 .layout {
   display: grid;
-  grid-template-columns: 370px minmax(0, 1fr);
+  grid-template-columns: 280px minmax(0, 1fr);
   gap: clamp(2.4rem, 5vw, 5.8rem);
   padding: 3.1rem 3.1rem 2rem;
 }
@@ -189,7 +189,7 @@ h2 {
 }
 
 .portrait {
-  width: min(292px, 100%);
+  width: min(210px, 100%);
   aspect-ratio: 1;
   display: grid;
   place-items: center;
@@ -368,24 +368,7 @@ h1 {
 
 .publication-list {
   display: grid;
-  gap: 1.05rem;
-}
-
-.publication-card,
-.project-card,
-.timeline article {
-  border: 0;
-  border-radius: 8px;
-  background: color-mix(in srgb, var(--soft) 72%, var(--frame));
-  box-shadow: none;
-}
-
-.publication-card {
-  padding: 1.1rem 1.15rem;
-}
-
-.publication-card.compact {
-  padding: 0.95rem 1.05rem;
+  gap: 1.3rem;
 }
 
 .publication-card h3 {
@@ -498,11 +481,11 @@ h1 {
 
 .timeline {
   display: grid;
-  gap: 0.85rem;
+  gap: 1.25rem;
 }
 
 .news-list {
-  max-width: 760px;
+  max-width: 880px;
 }
 
 .news-list article {
@@ -530,10 +513,6 @@ h1 {
 
 .news-list time {
   margin-bottom: 0;
-}
-
-.timeline article {
-  padding: 1rem;
 }
 
 .timeline time {
@@ -575,7 +554,7 @@ h1 {
   }
 
   .profile {
-    max-width: 520px;
+    max-width: 340px;
     margin: 0 auto;
   }
 
@@ -639,7 +618,7 @@ h1 {
   }
 
   .portrait {
-    width: min(250px, 86vw);
+    width: min(180px, 80vw);
   }
 
   h1 {
